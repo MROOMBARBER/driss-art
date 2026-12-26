@@ -1,1 +1,57 @@
-{"framework":null,"buildCommand":"mkdir -p dist && cp index.html atelier.css art-icon.svg atelier.webp dessin.webp piano.webp guitare.webp portrait.webp tableau.webp robots.txt sitemap.xml dist/","outputDirectory":"dist","redirects":[{"source":"/connexion","destination":"/","permanent":false},{"source":"/admin/:path*","destination":"/","permanent":false},{"source":"/dashboard","destination":"/","permanent":false},{"source":"/portal.html","destination":"/","permanent":false}],"headers":[{"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"},{"key":"X-Frame-Options","value":"DENY"}]}]}
+{
+  "framework": null,
+  "buildCommand": "node studio/build.mjs",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/connexion",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/portal.html",
+      "destination": "/",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/art/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    }
+  ],
+  "cleanUrls": true,
+  "trailingSlash": false
+}

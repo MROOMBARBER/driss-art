@@ -1,41 +1,48 @@
-<!doctype html>
-<html lang="fr-MA"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Driss Art | Cours de dessin, piano et guitare à domicile à Casablanca</title>
-<meta name="description" content="Cours particuliers à domicile à Casablanca. Apprenez le dessin, le piano ou la guitare avec Driss. Commandez un portrait d’après photo ou un tableau sur mesure.">
-<meta name="theme-color" content="#faf6ec"><link rel="icon" href="/art-icon.svg"><link rel="stylesheet" href="/atelier.css">
-<meta property="og:title" content="Driss Art — Cours à domicile et créations sur mesure"><meta property="og:image" content="https://driss-xauusd.vercel.app/atelier.webp">
-</head><body>
-<header><div class="wrap bar"><a href="#" class="logo">Driss <i>Art</i></a><nav><a href="#cours">Cours à domicile</a><a href="#creations">Portraits & tableaux</a><a href="#contact">Contact</a></nav><a class="btn" href="https://wa.me/212614660292">WhatsApp ↗</a><button id="menu" aria-label="Menu" aria-expanded="false">☰</button></div></header>
-<main>
-<section class="wrap hero"><div class="intro">
-<div class="tag">Casablanca, Maroc</div>
-<h1>Le dessin et<br>la musique<br><i>chez vous.</i></h1>
-<p>Je m’appelle Driss. Je donne des cours particuliers de dessin, de piano et de guitare à domicile. Je réalise aussi vos portraits et tableaux sur commande.</p>
-<div class="actions"><a class="btn" href="#cours">Explorer les cours ↓</a><a class="line" href="#creations">Commander une œuvre ↗</a></div></div>
-<figure><img src="/atelier.webp" fetchpriority="high" alt="Illustration d’un portrait au crayon en cours de réalisation"><div class="tape"></div><figcaption>Étude au crayon</figcaption></figure></section>
-<section id="cours"><div class="wrap"><div class="tag">Cours particuliers</div><h2>À chacun <i>son rythme.</i></h2>
-<div class="grid">
-<article><img src="/dessin.webp" loading="lazy" alt="Cours de dessin"><h3>Dessin</h3><p>Observer les proportions, construire un visage et donner du relief avec les ombres et la lumière.</p><button class="line" data-service="Dessin">Demander un cours ↗</button></article><article><img src="/piano.webp" loading="lazy" alt="Cours de piano"><h3>Piano</h3><p>Se repérer sur le clavier, coordonner les deux mains et jouer un morceau de votre choix.</p><button class="line" data-service="Piano">Demander un cours ↗</button></article><article><img src="/guitare.webp" loading="lazy" alt="Cours de guitare"><h3>Guitare</h3><p>Poser les doigts, enchaîner les accords et travailler le rythme pour accompagner une chanson.</p><button class="line" data-service="Guitare">Demander un cours ↗</button></article>
-</div></div></section>
-<section id="creations" class="wrap"><div class="tag">Sur commande</div><h2>Portraits <i>& tableaux.</i></h2>
-<div class="grid duo"><article><img loading="lazy" src="/portrait.webp" alt="Exemple de portrait encadré"><h3>Portrait d’après photo</h3><p>Un visage, un couple ou une famille. Je peux réunir des proches sur un même dessin à partir de photos séparées.</p><button class="line" data-service="Portrait">Commander un portrait ↗</button></article>
-<article><img loading="lazy" src="/tableau.webp" alt="Exemple de tableau aux tons bleus et ocre"><h3>Tableau personnalisé</h3><p>Un paysage familier ou une idée pour votre intérieur ? Parlons du sujet, des couleurs et du format qui convient à votre pièce.</p><button class="line" data-service="Tableau">Demander un devis ↗</button></article></div>
-<small>Images d’illustration générées par IA. Contactez-moi pour voir des exemples de mon travail.</small></section>
+<main id="contenu">
+  <section class="wrap hero" aria-labelledby="headline">
+    <div class="pitch">
+      <h1 id="headline">
+        <span class="headline-one">COURS DESSIN</span>
+        <span class="headline-two">/ MUSIQUE<svg class="rays" viewBox="0 0 65 60" aria-hidden="true"><path d="M5 33Q9 12 16 2L21 5L9 35ZM21 40Q37 19 53 15L56 21L24 43ZM31 51Q48 47 62 49L62 55L31 55Z"/></svg></span>
+        <span class="byhand">Chez vous à <span>Casablanca<svg viewBox="0 0 240 19" preserveAspectRatio="none" aria-hidden="true"><path d="M1 13Q91 -3 213 4L239 9Q115 5 11 17L14 15Z"/><path d="M44 17Q130 7 212 12Q129 9 44 19Z"/></svg></span></span>
+      </h1>
+      <div class="rates">
+        <div><span class="rate-icon">{{music}}</span><span>Piano, guitare ou violon</span><span class="dots"></span><strong>300 DH<small>/h</small></strong></div>
+        <div><span class="rate-icon">{{pencil-line}}</span><span>Dessin</span><span class="dots"></span><strong>500 DH<small>/h</small></strong></div>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="#cours" data-book="any">{{whatsapp}}Réserver un cours</a>
+        <a class="secondary" href="#creations">Voir les portraits {{arrow-down}}</a>
+      </div>
+    </div>
+    <div class="cover">
+      <picture>
+        <source media="(max-width: 620px)" srcset="/art/intro-mobile.webp">
+        <img width="1254" height="1254" src="/art/dessin-musique.webp" fetchpriority="high" alt="Portrait au fusain, casque audio, guitare, touches de piano et crayons sur des coups de pinceau bleus">
+      </picture>
+    </div>
+  </section>
+  <section id="cours" class="section tinted">
+    <div class="wrap">
+      <div class="head-row"><h2>{{burst}}Choisissez votre cours</h2>
+        <div class="filters" role="group" aria-label="Filtrer les cours" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Tous</button>
+          <button type="button" data-filter="musique" aria-pressed="false">Musique</button>
+          <button type="button" data-filter="dessin" aria-pressed="false">Dessin</button>
+        </div>
+      </div>
+      {{courses}}
+    </div>
+  </section>
+  <section id="creations" class="wrap section">
+    <div class="head-row"><h2>{{burst}}Portraits &amp; tableaux</h2>
+      <a class="secondary" href="{{galleryUrl}}">Commander sur mesure {{arrow-up-right}}</a>
+    </div>
+    <p class="sub">Je dessine vos portraits d’après photo et je peins vos tableaux sur commande. Choisissez un exemple et envoyez-moi votre idée sur WhatsApp pour un devis.</p>
+    {{works}}
+  </section>
+  <section id="faq" class="tinted section"><div class="wrap faq">
+    <h2>{{burst}}Questions fréquentes</h2>
+    <div>{{faq}}</div>
+  </div></section>
 </main>
-<footer id="contact"><div class="wrap"><h2>Parlons de <i>votre projet.</i></h2><p>Contactez-moi pour connaître les tarifs et les disponibilités à Casablanca.</p><div class="actions"><a class="btn" href="https://wa.me/212614660292">Écrire sur WhatsApp ↗</a><a class="line" href="tel:+212614660292">+212 614 660 292</a></div></div></footer>
-<dialog aria-labelledby="subject"><form><button type="button" aria-label="Fermer" id="close">×</button><h3 id="subject"></h3><label id="hint" for="details"></label><textarea id="details" rows="4" maxlength="500"></textarea><p id="note"></p><button class="btn">Continuer sur WhatsApp ↗</button></form></dialog>
-<script>
-const menu=document.querySelector('#menu'),nav=document.querySelector('nav'),d=document.querySelector('dialog'),field=document.querySelector('textarea');let msg;
-function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰'}
-menu.onclick=()=>toggle(!nav.classList.contains('open'));nav.onclick=()=>toggle(false);
-document.querySelector('#close').onclick=()=>d.close();
-document.querySelectorAll('[data-service]').forEach(b=>b.onclick=()=>{
-let s=b.dataset.service,art=['Portrait','Tableau'].includes(s);
-msg='Bonjour Driss, je souhaite '+(art?'commander un '+s.toLowerCase()+' personnalisé. Quels sont vos tarifs et délais ?':'prendre des cours de '+s.toLowerCase()+' à domicile à Casablanca. Quels sont vos tarifs et disponibilités ?');
-document.querySelector('#subject').textContent=art?s+' sur mesure':'Cours de '+s.toLowerCase();
-document.querySelector('#hint').textContent=art?'Sujet et dimensions souhaitées (facultatif)':'Quartier, niveau et horaires souhaités (facultatif)';
-document.querySelector('#note').textContent=art?'Vous pourrez joindre vos photos dans WhatsApp.':'Le créneau sera confirmé avec Driss sur WhatsApp.';
-field.value='';d.showModal()});
-document.querySelector('form').onsubmit=e=>{e.preventDefault();location.href='https://wa.me/212614660292?text='+encodeURIComponent(msg+'\n'+field.value.trim())};
-</script></body></html>
